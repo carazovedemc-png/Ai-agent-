@@ -1,0 +1,6 @@
+{
+  "name": "Agent Control",
+  "description": "Dynamic control center and runtime for a local AI Agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
